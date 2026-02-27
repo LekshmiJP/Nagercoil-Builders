@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nagercoil Builders - Renovation</title>
+    <!-- Font Awesome for Social & Contact Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navbar Section -->
+    <header class="navbar">
+        <div class="logo">
+            <a href="index.html">
+                <img src="Images/logo.jpg" alt="Nagercoil Builders Logo">
+            </a>
+        </div>
+        <nav class="nav-links">
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="design&plan.html">Plan & Pricing</a>
+            <a href="projects.html">Projects</a>
+            <a href="#" class="enquiry-btn" onclick="openEnquiryModal(event)">Enquiry</a>
+        </nav>
+    </header>
+
+    <!-- Service Hero Section -->
+    <section class="service-details-hero">
+        <img src="Images/renovationheroimage.png" alt="Renovation Hero Background">
+    </section>
+
+    <!-- Service Details Content -->
+    <section class="service-details-content">
+        <div class="service-details-text">
+            <h2><span class="highlight-text">Renovation</span></h2>
+            <p>Renovation involves the process of improving, updating, or repairing an existing structure to enhance its
+                functionality, aesthetic appeal, and overall value. These services span from minor cosmetic
+                enhancements, such as fresh paint and new flooring, to major structural changes like room additions,
+                kitchen and bathroom remodels, or complete building overhauls. Skilled renovation professionals work
+                closely with clients to understand their vision, seamlessly blending modern design principles with the
+                building's original character while ensuring compliance with current safety and building codes.</p>
+        </div>
+        <div class="service-details-image">
+            <img src="Images/renovation image 2.png" alt="Renovation Illustration">
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer-section">
+        <div class="footer-container">
+            <!-- Column 1: Brand Info -->
+            <div class="footer-col brand-col">
+                <div class="footer-logo">
+                    <img src="Images/logo.jpg" alt="Nagercoil Builders Logo">
+                </div>
+                <p>Nagercoil Builders offering a range of<br>services from residential and commercial<br>building to
+                    interior design and renovation.</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon youtube"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="social-icon facebook"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+
+            <!-- Column 2: Categories -->
+            <div class="footer-col links-col">
+                <h3 class="footer-heading">Categories</h3>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="design&plan.html">Plans and Pricing</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Contact Us -->
+            <div class="footer-col contact-col">
+                <h3 class="footer-heading">Contact Us</h3>
+                <ul class="contact-info">
+                    <li>
+                        <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                        <span>+91 9597751076, 9443102048</span>
+                    </li>
+                    <li>
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <span>nagercoilbuilders2@gmail.com</span>
+                    </li>
+                    <li>
+                        <div class="contact-icon"><i class="fas fa-globe"></i></div>
+                        <span>www.nagercoilbuilders.com</span>
+                    </li>
+                    <li class="align-start">
+                        <div class="contact-icon"><i class="fas fa-paper-plane"></i></div>
+                        <span>4/26A Adaikalapattinam,<br>Pavoorchatram.</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Enquiry Modal -->
+    <div id="enquiryModal" class="enquiry-modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeEnquiryModal()">&times;</span>
+
+            <div class="modal-left">
+                <h3>Do you have a <span class="highlight-text">Questions?</span></h3>
+                <p>Serving the greater Seattle area beyond. For more information on our services, or to inquire about a
+                    future project, give us a call!</p>
+                <div class="modal-illustration">
+                    <img src="Images/enquiryillustration.png" alt="Enquiry Illustration">
+                </div>
+            </div>
+
+            <div class="modal-right">
+                <h3>Quick <span class="highlight-text">Enquiry</span></h3>
+                <form id="enquiryForm" onsubmit="event.preventDefault();">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" placeholder="Enter Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" placeholder="Enter Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <input type="tel" placeholder="Enter Phone Number" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Select Services</label>
+                        <select required>
+                            <option value="" disabled selected>Services</option>
+                            <option value="Plan & Design">Plan & Design</option>
+                            <option value="Construction">Construction</option>
+                            <option value="Flooring Work">Flooring Work</option>
+                            <option value="Painting Work">Painting Work</option>
+                            <option value="Interior Design">Interior Design</option>
+                            <option value="Carpentry Work">Carpentry Work</option>
+                            <option value="Consulting">Consulting</option>
+                            <option value="3D Elevation Design">3D Elevation Design</option>
+                            <option value="Electronic Work">Electronic Work</option>
+                            <option value="Interior Work">Interior Work</option>
+                            <option value="Renovation">Renovation</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Your Message</label>
+                        <textarea placeholder="Your Message" rows="4" required></textarea>
+                    </div>
+                    <div class="form-checkbox">
+                        <input type="checkbox" id="notRobot" required>
+                        <label for="notRobot">I'm not a robot</label>
+                    </div>
+                    <button type="submit" class="submit-btn">Submit</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Enquiry Modal Script -->
+    <script>
+        function openEnquiryModal(event) {
+            if (event) event.preventDefault();
+            document.getElementById('enquiryModal').style.display = 'flex';
+        }
+
+        function closeEnquiryModal() {
+            document.getElementById('enquiryModal').style.display = 'none';
+        }
+
+        // Close when clicking outside of the modal content
+        window.onclick = function (event) {
+            let modal = document.getElementById('enquiryModal');
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+    </script>
+</body>
+
+</html>
